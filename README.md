@@ -58,13 +58,17 @@ tasksync/
 
 ## Firebase Setup
 
-The project includes a placeholder `google-services.json` file. To use real Firebase services:
+⚠️ **IMPORTANT:** The project includes a **PLACEHOLDER** `google-services.json` file with dummy values that will NOT work for actual Firebase features.
+
+To use real Firebase services:
 
 1. Create a project in [Firebase Console](https://console.firebase.google.com/)
 2. Add an Android app with package name: `com.ramesh.tasksync`
 3. Download the real `google-services.json` file
 4. Replace the placeholder file in `app/google-services.json`
 5. Enable Firestore and Authentication in Firebase Console
+
+See `app/GOOGLE_SERVICES_README.txt` for more details.
 
 ## Common Issues
 
